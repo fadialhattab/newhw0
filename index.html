@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .main {
+            background-image: url(media/background.jpg);
+            width: 100vw;
+            height: 100vh;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-form {
+            width: 350px;
+            background-color: rgba(255, 255, 255, 0.5);
+            display: flex;
+            flex-direction: column;
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .login-form h2 {
+            padding: 20px 0;
+        }
+
+        .login-form input[type="text"],
+        .login-form input[type="password"] {
+            padding: 15px 5px;
+            margin: 5px 0;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border: none;
+            outline: none;
+        }
+        .login-form input[type="submit"]{
+             padding: 15px 5px;
+            margin: 5px 0;
+            border-radius: 5px;
+            background-color: rgb(7, 81, 7);
+            border: none;
+            outline: none;
+            color: white;
+        }
+        .footer{
+            display: flex;
+            justify-content: space-between;
+            font-size: smaller;
+        }
+        .check{
+            display: flex;
+            align-items: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="main">
+        <form class="login-form">
+            <h2>Account Login</h2>
+            <input type="text" placeholder="user name">
+            <input type="password" placeholder="password">
+            <input type="submit" value="LOGIN">
+            <div class="footer">
+                <div class="check">
+                    <input type="checkbox">
+                    <label> remember me</label>
+                </div>
+                <a href="#">Forgot Password?</a>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
